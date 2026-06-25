@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# Audio files (large; never commit)
+*.m4b
+*.m4a
+*.mp3
+*.wav
+*.flac
+*.ogg
+*.aac
+*.opus
+
+# Tool outputs
+previews/
+candidate_sample.wav
+*_cleaned.m4b
+*_cleaned.mp3
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.idea/
+.vscode/
+*.swp
+*.swo
